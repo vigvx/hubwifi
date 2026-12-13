@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FFC400">
+<meta name="robots" content="noindex">
+<title>Wi-Fi</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="topo">
+  <div class="topo-in">
+    <span class="selo">Wi-Fi</span>
+    <p class="sub">Conecte-se à internet de</p>
+    <h1 id="nome">Carregando…</h1>
+  </div>
+</header>
+
+<main class="corpo">
+  <section id="painel" class="bloco" hidden>
+    <p class="rotulo">Rede</p>
+    <p id="rede" class="chave"></p>
+    <button id="btn-rede" class="btn contorno" type="button">Copiar nome da rede</button>
+
+    <div id="bloco-senha">
+      <p class="rotulo" style="margin-top:22px">Senha</p>
+      <p id="senha" class="chave"></p>
+      <button id="btn-senha" class="btn amarelo" type="button">Copiar senha</button>
+    </div>
+
+    <div class="qr-area">
+      <img id="qr" alt="QR Code para conectar ao Wi-Fi" width="240" height="240">
+      <p class="dica">Aponte a câmera de outro celular para o QR Code e toque em conectar.</p>
+    </div>
+  </section>
+
+  <section id="indisponivel" class="bloco" hidden>
+    <p class="rotulo">Esta página não está disponível.</p>
+    <p class="dica">Peça ajuda a alguém do estabelecimento.</p>
+  </section>
+
+  <aside class="aviso" id="aviso" hidden>
+    <p><strong>Pelo mesmo celular?</strong> Abra os ajustes de Wi-Fi, escolha a rede acima e cole a senha copiada.</p>
+  </aside>
+</main>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/js/qrcode.js"></script>
+<script src="/js/wifi.js"></script>
+</body>
+</html>
