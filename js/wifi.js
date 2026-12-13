@@ -78,8 +78,6 @@
     } else {
       $('bloco-senha').hidden = true;   // rede aberta, sem senha
     }
-    $('btn-rede').addEventListener('click', (ev) =>
-      copiar(est.rede, 'Nome da rede copiado', ev.currentTarget));
 
     const qr = qrcode(0, 'M');
     qr.addData(codigoWifi(est));
