@@ -1,0 +1,11 @@
+[
+  {
+    "slug": "exemplo",
+    "nome": "Estabelecimento Exemplo",
+    "rede": "Exemplo-Convidados",
+    "senha": "senha-do-wifi",
+    "seguranca": "WPA",
+    "oculta": false,
+    "ativo": true
+  }
+]
