@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "exemplo",
+    "nome": "Estabelecimento Exemplo",
+    "cidade": "Sao Paulo",
+    "tipo_chave": "email",
+    "chave": "pagamentos@exemplo.com.br",
+    "ativo": true
+  },
+  {
+    "slug": "desativado",
+    "nome": "Exemplo Desativado",
+    "cidade": "Sao Paulo",
+    "tipo_chave": "cnpj",
+    "chave": "00000000000000",
+    "ativo": false
+  }
+]
