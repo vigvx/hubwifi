@@ -1,9 +1,9 @@
 [
   {
-    "slug": "exemplo",
-    "nome": "Estabelecimento Exemplo",
-    "rede": "Exemplo-Convidados",
-    "senha": "senha-do-wifi",
+    "slug": "seujaime",
+    "nome": "Barbearia Seu Jaime",
+    "rede": "STARK_II",
+    "senha": "@pepedro_Vini#07",
     "seguranca": "WPA",
     "oculta": false,
     "ativo": true
